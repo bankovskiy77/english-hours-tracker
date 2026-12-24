@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@layer base {
+  :root {
+    --wine-950: 0.18 0.035 9; --wine-900: 0.215 0.041 10; --wine-850: 0.255 0.047 11; --wine-800: 0.30 0.052 12;
+    --gold-300: 0.90 0.12 91; --gold-400: 0.84 0.14 85; --gold-500: 0.75 0.14 76; --cream-100: 0.96 0.022 88; --muted-warm: 0.73 0.035 60;
+    --background: var(--wine-950); --foreground: var(--cream-100); --card: var(--wine-900); --card-foreground: var(--cream-100); --popover: var(--wine-850); --popover-foreground: var(--cream-100); --primary: var(--gold-400); --primary-foreground: var(--wine-950); --secondary: var(--wine-800); --secondary-foreground: var(--cream-100); --muted: var(--wine-800); --muted-foreground: var(--muted-warm); --accent: var(--wine-800); --accent-foreground: var(--gold-300); --destructive: 0.60 0.19 28; --destructive-foreground: var(--cream-100); --border: 0.36 0.055 16; --input: 0.40 0.06 18; --ring: var(--gold-300); --radius: 0.875rem;
+    --sidebar-background: var(--wine-900); --sidebar-foreground: var(--cream-100); --sidebar-primary: var(--gold-400); --sidebar-primary-foreground: var(--wine-950); --sidebar-accent: var(--wine-800); --sidebar-accent-foreground: var(--cream-100); --sidebar-border: var(--border); --sidebar-ring: var(--gold-300);
+  }
+  * { @apply border-border; box-sizing: border-box; }
+  html { min-width: 320px; min-height: 100%; background: oklch(var(--background)); color-scheme: dark; }
+  body { margin: 0; min-width: 320px; min-height: 100dvh; background: oklch(var(--background)); color: oklch(var(--foreground)); font-family: 'Manrope', sans-serif; font-size: 16px; line-height: 1.55; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+  button, input { font: inherit; }
+  button { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  button:focus-visible, input:focus-visible, [role='button']:focus-visible { outline: 3px solid oklch(var(--ring)); outline-offset: 3px; }
+  ::selection { background: oklch(var(--gold-400) / 0.32); }
+}
