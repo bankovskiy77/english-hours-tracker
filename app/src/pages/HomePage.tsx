@@ -86,10 +86,10 @@ export function HomePage({ entries, initialMinutes, today, onAdd, onOpenStats }:
           </button>
           <div className="counter-value" aria-live="polite">
             <div>
-              <strong>{formatHours(displayedMinutes)}</strong>
-              <span>ч</span>
+              <strong>{formatDuration(displayedMinutes)}</strong>
+            
             </div>
-            <p>часов сегодня</p>
+            <p>сегодня</p>
           </div>
           <button
             type="button"
